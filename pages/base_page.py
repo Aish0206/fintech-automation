@@ -6,6 +6,8 @@ class BasePage:
     
     def __init__(self,page: Page):
         self.page = page #every page needs the browser reference
+        #LogOut
+        self.log_out = page.get_by_role('link', name="Log Out")
 
     #Common actions ALL pages can use:
     def goto(self, path: str):

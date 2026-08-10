@@ -52,7 +52,9 @@ class RegisterPage(BasePage):
             "confirm_password_not_match" : page.locator('[id="repeatedPassword.errors"]')
         
         }
-       
+
+        #LogOut
+        self.log_out = page.get_by_role('link', name="Log Out")
 
 
     def load(self):
