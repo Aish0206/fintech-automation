@@ -53,10 +53,6 @@ class RegisterPage(BasePage):
         
         }
 
-        #LogOut
-        self.log_out = page.get_by_role('link', name="Log Out")
-
-
     def load(self):
         #Open the registration page.
         self.goto("/register.htm")
