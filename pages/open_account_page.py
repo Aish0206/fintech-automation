@@ -24,6 +24,9 @@ class OpenAccountPage(BasePage):
         #self.from_account_dropdown.select_option()
         self.open_account_button.click()
 
+    def existing_account(self):
+        return self.from_account_dropdown.inner_text()
+    
     def get_new_account_number(self):
         #return the newly created account number
         return self.new_account_id.inner_text()         
