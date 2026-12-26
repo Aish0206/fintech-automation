@@ -1,8 +1,9 @@
 from playwright.sync_api import Page
+from config import BASE_URL
 
 class BasePage:
     #base url of site
-    BASE_URL = "https://parabank.parasoft.com/parabank"
+    BASE_URL = BASE_URL #comes from config, not hardcoded
     
     def __init__(self,page: Page):
         self.page = page #every page needs the browser reference

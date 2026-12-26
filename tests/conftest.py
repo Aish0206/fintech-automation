@@ -4,6 +4,7 @@ import pytest
 from playwright.sync_api import Page
 from pages.register_page import RegisterPage
 
+from config import DEFAULT_PASSWORD
 
 @pytest.fixture(scope="function")
 def register_user(page: Page):
@@ -11,7 +12,7 @@ def register_user(page: Page):
 
     # Generate a unique username for each test
     username = f"user_{int(time.time())}"
-    password = "pass@123"
+    password = DEFAULT_PASSWORD
 
     # Open the registration page
     register_page = RegisterPage(page)
